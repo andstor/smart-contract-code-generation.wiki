@@ -2,7 +2,7 @@
 
 > 🔒 Securing code generation from transformer based models.
 
-* [Project README](https://github.com/andstor/secure-code-generation#readme)
+* [Project README](https://github.com/andstor/smart-contract-code-generation#readme)
 
 ## Table of Contents
 
