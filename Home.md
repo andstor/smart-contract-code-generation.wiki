@@ -8,7 +8,7 @@
 
 * **[Transformers](Transformers)** 🧠
 * **[Dataset](Dataset)** 📚
-* **[Training](Training)** 🎓
+* **[Fine-tuning](Fine-tuning)** :wrench:
 * **[Look into](Look-into)** 👀
 * **[How to ...](How-to)** ❓
 * **[Other](Other)** 🍬  
