@@ -8,7 +8,7 @@
 
 * **[Transformers](Transformers)** 🧠
 * **[Dataset](Dataset)** 📚
-* **[Theory](Theory)** 🎓
+* **[Training](Training)** 🎓
 * **[Look into](Look-into)** 👀
 * **[How to ...](How-to)** ❓
 * **[Other](Other)** 🍬  
